@@ -113,3 +113,51 @@ window.addEventListener("scroll", () => {
         backToTopBtn.style.display = "none";
     }
 });
+
+// ===== Modal WhatsApp =====
+const whatsappLinks = document.querySelectorAll('a[href*="wa.me"]');
+const modal = document.getElementById('whatsapp-modal');
+const modalConfirm = document.getElementById('modal-confirm');
+const modalCancel = document.getElementById('modal-cancel');
+
+// Función abrir modal
+function openModal(e) {
+    e.preventDefault();
+    // Obtener el enlace original
+    const targetUrl = this.href;
+    // Asignarlo al botón de confirmar
+    modalConfirm.href = targetUrl;
+    // Mostrar modal
+    modal.classList.add('active');
+    modal.setAttribute('aria-hidden', 'false');
+}
+
+// Función cerrar modal
+function closeModal() {
+    modal.classList.remove('active');
+    modal.setAttribute('aria-hidden', 'true');
+}
+
+// Event Listeners
+whatsappLinks.forEach(link => {
+    link.addEventListener('click', openModal);
+});
+
+if (modalCancel) {
+    modalCancel.addEventListener('click', closeModal);
+}
+
+// Cerrar si clic fuera del contenido
+if (modal) {
+    modal.addEventListener('click', (e) => {
+        if (e.target === modal) {
+            closeModal();
+        }
+    });
+
+    // Cerrar al dar confirmar (opcional, para que al volver no siga abierto)
+    modalConfirm.addEventListener('click', () => {
+        setTimeout(closeModal, 500);
+    });
+}
+
