@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Poppins:wght@400;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:wght@400;500;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="assets/css/style.css" />
     <script defer src="assets/js/main.js"></script>
@@ -19,14 +19,12 @@
 <body>
 
     <!-- Top Bar -->
-    <div class="top-bar">
-        <div class="container top-bar-content">
-            <div class="top-info">
-                <span>📍 Bulnes 470, oficina 75. Chillán</span>
-                <span>📞 +56 9 3949 9906</span>
-            </div>
-            <div class="top-socials">
-                <span>Horario: Lunes-Viernes (Ver abajo) | Sábado: 10-14 hrs</span>
+    <div class="top-bar" style="padding: 0.8rem 0;">
+        <div class="container top-bar-content" style="justify-content: center;">
+            <div class="top-info" style="display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; text-align: center;">
+                <span>📍 Chillán (Clínica) y Concepción (Domicilio)</span>
+                <span>📞 Chillán: +56 9 3949 9906</span>
+                <span>📞 Concepción: <a href="https://wa.me/56990915094?text=Hola,%20me%20gustaria%20consultar%20por%20atenci%C3%B3n%20a%20domicilio%20en%20Concepci%C3%B3n" target="_blank" style="color: white; text-decoration: underline;">+56 9 9091 5094</a></span>
             </div>
         </div>
     </div>
@@ -51,7 +49,8 @@
                     <li><a href="#ubicacion" class="nav-link">Ubicación</a></li>
                 </ul>
             </nav>
-            <a class="btn-primary desktop-only" href="https://wa.me/56939499906" target="_blank"
+            <a class="btn-primary desktop-only"
+                href="https://www.fresha.com/book-now/kiromov-mvns92yn/all-offer?share=true&pId=2783046" target="_blank"
                 rel="noopener noreferrer">
                 Agendar
             </a>
@@ -60,25 +59,25 @@
 
     <!-- Hero -->
     <main id="inicio">
-        <!-- Hero -->
-        <main id="inicio">
-            <section class="hero-medical">
+        <section class="hero-medical">
                 <div class="container">
+                    <div style="text-align: center; margin-bottom: 2rem; width: 100%;">
+                        <img src="assets/img/KIROMOV.png" alt="Kiromov Logo Principal"
+                            style="max-width: 450px; width: 100%; height: auto; margin: 0 auto; display: block; mix-blend-mode: multiply; filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.05));">
+                    </div>
                     <div class="hero-grid">
-                        <div class="hero-text-medical">
-                            <div class="hero-brand-medical">
-                                <img src="assets/img/Logo.png" alt="Kiromov Logo" class="hero-logo-img">
-                            </div>
-                            <p class="hero-badge">Kinesiología y Terapia Manual Ortopédica</p>
-                            <h1>Rehabilitación experta cerca de ti</h1>
+                        <div class="hero-text-medical reveal">
+                            <p class="hero-badge">✨ Kinesiología y Terapia Manual Ortopédica</p>
+                            <h1>Rehabilitación<br>Experta y Humana</h1>
                             <p class="hero-desc">
                                 En Kiromov, transformamos tu calidad de vida a través de la Terapia Manual Ortopédica
-                                y la kinesiología avanzada. Tu cuerpo puede sanar, nosotros te ayudamos a lograrlo.
+                                y la kinesiología avanzada. Tu cuerpo puede sanar junto a nosotros.
                             </p>
                             <div class="hero-actions">
-                                <a class="btn-primary" href="https://wa.me/56939499906" target="_blank"
-                                    rel="noopener noreferrer">
-                                    Reservar Cita
+                                <a class="btn-primary"
+                                    href="https://www.fresha.com/book-now/kiromov-mvns92yn/all-offer?share=true&pId=2783046"
+                                    target="_blank" rel="noopener noreferrer">
+                                    Reservar mi Cita <span>→</span>
                                 </a>
                             </div>
                         </div>
@@ -93,28 +92,32 @@
                 <!-- Floating Cards -->
                 <div class="container floating-cards-container">
                     <div class="floating-grid">
-                        <div class="info-card">
+                        <div class="info-card reveal delay-100">
                             <h3>🕒 Horarios</h3>
-                            <p><strong>Lunes, Martes, Viernes:</strong> 10:00 - 12:00</p>
-                            <p><strong>Miércoles, Jueves:</strong> 16:00 - 19:00</p>
-                            <p><strong>Sábado:</strong> 10:00 - 14:00</p>
+                            <p><strong>Lunes, Miércoles, Viernes:</strong> 15:00 - 20:00 </p>
+                            <p><strong>Martes, Jueves y Sábado:</strong> 10:00 - 14:00</p>
                         </div>
-                        <div class="info-card accent">
-                            <h3>📍 Ubicación</h3>
-                            <p>Bulnes 470, oficina 75</p>
-                            <p>Chillán, Región de Ñuble</p>
+                        <div class="info-card accent reveal delay-200">
+                            <h3>📍 Atención</h3>
+                            <p><strong>Clínica Chillán:</strong> Bulnes 470, of. 75</p>
+                            <p style="margin-top: 0.5rem; font-size: 0.9em;"><strong>Concepción a
+                                    domicilio:</strong><br>Previa coordinación vía wsp al <a
+                                    href="https://wa.me/56990915094?text=Hola,%20me%20gustaria%20consultar%20por%20atenci%C3%B3n%20a%20domicilio%20en%20Concepci%C3%B3n"
+                                    target="_blank" style="color: var(--primary); font-weight: bold;">+56990915094</a>
+                            </p>
                         </div>
-                        <div class="info-card dark">
+                        <div class="info-card dark reveal delay-300">
                             <h3>📅 Agenda</h3>
                             <p>Reserva tu evaluación inicial hoy mismo.</p>
-                            <a href="#agenda" class="link-arrow">Agendar ahora &rarr;</a>
+                            <a href="https://www.fresha.com/book-now/kiromov-mvns92yn/all-offer?share=true&pId=2783046"
+                                target="_blank" rel="noopener noreferrer" class="link-arrow">Agendar ahora &rarr;</a>
                         </div>
                     </div>
                 </div>
             </section>
 
             <!-- Sección Problemas -->
-            <section id="problemas" class="section section-light">
+            <section id="problemas" class="section section-light reveal">
                 <div class="container">
                     <div class="grid-2">
                         <div class="problemas-text">
@@ -147,7 +150,7 @@
             </section>
 
             <!-- Sección Solución / Beneficios -->
-            <section id="solucion" class="section section-alt">
+            <section id="solucion" class="section section-alt reveal">
                 <div class="container">
                     <div class="text-center" style="margin-bottom: 3rem;">
                         <h2>Tu plan de recuperación</h2>
@@ -215,36 +218,54 @@
             </section>
 
             <!-- Testimonios -->
-            <section id="testimonios" class="section section-alt">
+            <section id="testimonios" class="section section-alt reveal">
                 <div class="container">
                     <h2>Testimonios</h2>
+                    <p style="text-align: center; margin-bottom: 2rem;">Opiniones reales de nuestros pacientes en Google
+                        Maps ⭐️⭐️⭐️⭐️⭐️</p>
                     <div class="testimonials-grid">
-                        <article class="testimonial">
-                            <img src="https://picsum.photos/60/60?random=1" alt="Arturo" class="avatar">
+                        <article class="testimonial reveal delay-100">
+                            <img src="https://ui-avatars.com/api/?name=Barbara+Mendoza&background=random"
+                                alt="Barbara Mendoza" class="avatar">
+                            <div class="stars" style="color: #FFD700; font-size: 1.2rem; margin-bottom: 0.5rem;">★★★★★
+                            </div>
                             <p>
-                                “Estoy fascinado con el trabajo de Kiromov, he tenido muchas complicaciones durante
-                                harto
-                                tiempo y acá han hecho un trabajo ¡Fantástico!”
+                                “Excelente servicio, nada de dolor se noto el cambio instantáneo, explica de forma clara
+                                y certera, dispuesto a resolver dudas y consultas con toda la buena disposición,
+                                excelente servicio volvería a venir y recomendado.”
                             </p>
-                            <p class="testimonial-name">— Arturo</p>
+                            <p class="testimonial-name">— Barbara Mendoza</p>
+                        </article>
+
+                        <article class="testimonial reveal delay-200">
+                            <img src="https://ui-avatars.com/api/?name=Daniela+Fuentes&background=random"
+                                alt="Daniela Fuentes" class="avatar">
+                            <div class="stars" style="color: #FFD700; font-size: 1.2rem; margin-bottom: 0.5rem;">★★★★★
+                            </div>
+                            <p>
+                                “Excelente atención por parte del profesional, súper preocupado y atento. Asistí por
+                                dolor de espalda y muñeca debido a mi profesión y luego de aprox 4 sesiones, mis
+                                molestias disminuyeron notablemente. Agradecida de ser parte de kiromov 🫶🏻”
+                            </p>
+                            <p class="testimonial-name">— Daniela Fuentes</p>
                         </article>
 
                         <article class="testimonial">
-                            <img src="https://picsum.photos/60/60?random=2" alt="Carolina" class="avatar">
+                            <img src="https://ui-avatars.com/api/?name=Mary+Arellano&background=random"
+                                alt="Mary Arellano" class="avatar">
+                            <div class="stars" style="color: #FFD700; font-size: 1.2rem; margin-bottom: 0.5rem;">★★★★★
+                            </div>
                             <p>
-                                “Llegué con una contractura cervical severa. No sólo me trataron, también me enseñaron
-                                ejercicios que sigo usando.”
+                                “Excelente la atención, explica todo detalladamente y muy asertivo en el diagnóstico.”
                             </p>
-                            <p class="testimonial-name">— Carolina</p>
+                            <p class="testimonial-name">— Mary Arellano</p>
                         </article>
-
-                        <article class="testimonial">
-                            <img src="https://picsum.photos/60/60?random=3" alt="Jocelyn" class="avatar">
-                            <p>
-                                “Totalmente recomendado Kiromov, me voy ¡Súper renovada!”
-                            </p>
-                            <p class="testimonial-name">— Jocelyn</p>
-                        </article>
+                    </div>
+                    <div style="text-align: center; margin-top: 2rem;">
+                        <a href="https://www.google.es/maps/place/Kiromov+-+Centro+Cl%C3%ADnico+de+Rehabilitaci%C3%B3n/@-36.6047522,-72.1067568,17z/data=!4m8!3m7!1s0x9669297d5a76dc03:0x9da667477175f10!8m2!3d-36.6047565!4d-72.1041819!9m1!1b1!16s%2Fg%2F11mdfnm_3w?entry=ttu&g_ep=EgoyMDI2MDMxNS4wIKXMDSoASAFQAw%3D%3D"
+                            target="_blank" rel="noopener noreferrer" class="link-arrow" style="font-weight: 500;">
+                            Ver más opiniones en Google Maps &rarr;
+                        </a>
                     </div>
                 </div>
             </section>
@@ -278,7 +299,7 @@
             </section>
 
             <!-- Agenda tu cita -->
-            <section id="agenda" class="section section-cta">
+            <section id="agenda" class="section section-cta reveal">
                 <div class="container">
                     <h2>Agenda tu cita hoy</h2>
                     <p>
@@ -294,25 +315,40 @@
                     <p>
                         Recupérate con el apoyo de expertos que realmente te escuchan.
                     </p>
-                    <a class="btn-primary" href="https://wa.me/56939499906" target="_blank" rel="noopener noreferrer">
-                        Agendar por WhatsApp
+                    <a class="btn-primary"
+                        href="https://www.fresha.com/book-now/kiromov-mvns92yn/all-offer?share=true&pId=2783046"
+                        target="_blank" rel="noopener noreferrer">
+                        Reservar Cita
                     </a>
                 </div>
             </section>
 
             <!-- Ubicación -->
-            <section id="ubicacion" class="section section-light">
+            <section id="ubicacion" class="section section-light reveal">
                 <div class="container">
                     <h2>Ubicación</h2>
                     <p>¿Dónde estamos? ¡Encuéntranos fácilmente!</p>
                     <p>
-                        📍 Nuestra clínica está ubicada en una zona estratégica y accesible:
+                        📍 <strong>Clínica Chillán:</strong> Nuestra clínica está ubicada en una zona estratégica y
+                        accesible:
                     </p>
                     <ul>
                         <li>Dirección: Bulnes 470, oficina 75. Chillán</li>
                         <li>🚌 A pasos de locomoción colectiva</li>
                         <li>🛍️ Cerca de centros comerciales y servicios</li>
                     </ul>
+                    <div
+                        style="margin-top: 2rem; padding: 1.5rem; background-color: var(--bg); border: 2px solid var(--accent); border-radius: var(--radius);">
+                        <h3 style="margin-bottom: 0.5rem; color: var(--accent);">🚙 Atención en Concepción a Domicilio
+                        </h3>
+                        <p style="margin-bottom: 0;">
+                            También atendemos directamente en tu hogar en Concepción para mayor comodidad.
+                            <strong>Previa coordinación vía WhatsApp al número:</strong> <a
+                                href="https://wa.me/56990915094?text=Hola,%20me%20gustaria%20consultar%20por%20atenci%C3%B3n%20a%20domicilio%20en%20Concepci%C3%B3n"
+                                target="_blank" class="highlight"
+                                style="text-decoration: underline; font-size: 1.1em;">+56 9 9091 5094</a>.
+                        </p>
+                    </div>
 
                     <!-- Mapa de Google Maps -->
                     <div class="map-container">
@@ -330,23 +366,28 @@
             <div class="container footer-content">
                 <p>© 2025 Kiromov. Todos los derechos reservados. Desarrollado con ❤️ para mejorar tu bienestar físico.
                 </p>
-                <div class="footer-links">
-                    <a href="#">Términos y ayuda</a>
-                    <a href="#">Política de privacidad</a>
-                    <span>Diseñado originalmente en Canva</span>
+                <div class="footer-links" style="margin-top: 1rem; display: flex; justify-content: center; gap: 20px;">
+                    <a href="https://www.instagram.com/kiromov.cl/" target="_blank" rel="noopener noreferrer" style="color: white; display: flex; align-items: center; gap: 8px;">
+                        <svg style="width: 20px; height: 20px; fill: currentColor;" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="mailto:contacto@kiromov.cl" style="color: white; display: flex; align-items: center; gap: 8px;">
+                        <svg style="width: 20px; height: 20px; fill: currentColor;" viewBox="0 0 24 24"><path d="M0 3v18h24v-18l-12 11-12-11zm12 13l12-11h-24l12 11z"/></svg>
+                        <span>contacto@kiromov.cl</span>
+                    </a>
                 </div>
             </div>
         </footer>
 
-        <!-- WhatsApp Modal -->
-        <div id="whatsapp-modal" class="modal-overlay" aria-hidden="true">
+        <!-- Modal Dinámico Redirección -->
+        <div id="redirect-modal" class="modal-overlay" aria-hidden="true">
             <div class="modal-content">
-                <h3>¿Listo para agendar?</h3>
-                <p>Serás dirigido a WhatsApp para coordinar tu cita con nosotros.</p>
+                <h3 id="modal-title">¿Listo para continuar?</h3>
+                <p id="modal-desc">Serás redirigido a otra página.</p>
                 <div class="modal-actions">
                     <button id="modal-cancel" class="btn-secondary">Cancelar</button>
                     <a id="modal-confirm" href="#" class="btn-primary" target="_blank"
-                        rel="noopener noreferrer">Continuar a WhatsApp</a>
+                        rel="noopener noreferrer">Continuar</a>
                 </div>
             </div>
         </div>

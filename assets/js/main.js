@@ -1,3 +1,16 @@
+// ===== reveal Animations (Scroll Observer) =====
+const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('in-view');
+        }
+    });
+}, { threshold: 0.1 });
+
+document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+});
+
 // ===== Mobile Menu =====
 const navToggle = document.querySelector(".nav-toggle");
 const nav = document.querySelector(".nav");
@@ -114,50 +127,59 @@ window.addEventListener("scroll", () => {
     }
 });
 
-// ===== Modal WhatsApp =====
-const whatsappLinks = document.querySelectorAll('a[href*="wa.me"]');
-const modal = document.getElementById('whatsapp-modal');
+// ===== Modal Dinámico de Redirección =====
+const redirectModal = document.getElementById('redirect-modal');
+const modalTitle = document.getElementById('modal-title');
+const modalDesc = document.getElementById('modal-desc');
 const modalConfirm = document.getElementById('modal-confirm');
 const modalCancel = document.getElementById('modal-cancel');
 
-// Función abrir modal
-function openModal(e) {
+const reservationLinks = document.querySelectorAll('a[href*="fresha.com"], a[href*="wa.me/56990915094"]');
+
+function openRedirectModal(e) {
     e.preventDefault();
-    // Obtener el enlace original
-    const targetUrl = this.href;
-    // Asignarlo al botón de confirmar
-    modalConfirm.href = targetUrl;
-    // Mostrar modal
-    modal.classList.add('active');
-    modal.setAttribute('aria-hidden', 'false');
+    const url = this.getAttribute('href');
+    modalConfirm.setAttribute('href', url);
+
+    if (url.includes('fresha.com')) {
+        modalTitle.textContent = 'Agenda en Chillán';
+        modalDesc.textContent = 'Serás redirigido a nuestra plataforma de reserva online Fresha para coordinar tu cita en la clínica de Chillán.';
+        modalConfirm.textContent = 'Ir a la Agenda Online';
+    } else if (url.includes('wa.me/56990915094')) {
+        modalTitle.textContent = 'Atención en Concepción';
+        modalDesc.textContent = 'Serás redirigido a WhatsApp para coordinar directamente tu atención a domicilio en Concepción.';
+        modalConfirm.textContent = 'Ir a WhatsApp';
+    }
+
+    if (redirectModal) {
+        redirectModal.classList.add('active');
+        redirectModal.setAttribute('aria-hidden', 'false');
+    }
 }
 
-// Función cerrar modal
-function closeModal() {
-    modal.classList.remove('active');
-    modal.setAttribute('aria-hidden', 'true');
+function closeRedirectModal() {
+    if (redirectModal) {
+        redirectModal.classList.remove('active');
+        redirectModal.setAttribute('aria-hidden', 'true');
+    }
 }
 
-// Event Listeners
-whatsappLinks.forEach(link => {
-    link.addEventListener('click', openModal);
+reservationLinks.forEach(link => {
+    link.addEventListener('click', openRedirectModal);
 });
 
 if (modalCancel) {
-    modalCancel.addEventListener('click', closeModal);
+    modalCancel.addEventListener('click', closeRedirectModal);
 }
 
-// Cerrar si clic fuera del contenido
-if (modal) {
-    modal.addEventListener('click', (e) => {
-        if (e.target === modal) {
-            closeModal();
-        }
+if (redirectModal) {
+    redirectModal.addEventListener('click', (e) => {
+        if (e.target === redirectModal) closeRedirectModal();
     });
+}
 
-    // Cerrar al dar confirmar (opcional, para que al volver no siga abierto)
+if (modalConfirm) {
     modalConfirm.addEventListener('click', () => {
-        setTimeout(closeModal, 500);
+        setTimeout(closeRedirectModal, 500);
     });
 }
-
