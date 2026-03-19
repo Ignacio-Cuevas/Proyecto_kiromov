@@ -6,7 +6,7 @@ Bienvenido al repositorio oficial del sitio web de **Kiromov**, un centro especi
 
 ## 🚀 Demo En Vivo
 Puedes ver el sitio funcionando en tiempo real aquí:
-👉 **[Ver Kiromov Online](https://andretorres-pro.github.io/Proyecto_kiromov/)** (Asegúrate de configurar tu rama `gh-pages` en GitHub)
+👉 **[Ver Kiromov Online](https://Ignacio-Cuevas.github.io/Proyecto_kiromov/)** (Asegúrate de configurar tu rama `gh-pages` en GitHub)
 
 ---
 
@@ -52,7 +52,7 @@ Si deseas clonar y correr este proyecto localmente:
 
 1. Clona el repositorio:
    ```bash
-   git clone https://github.com/TU_USUARIO/Proyecto_kiromov.git
+   git clone https://github.com/Ignacio-Cuevas/Proyecto_kiromov.git
    ```
 2. Navega al directorio:
    ```bash
