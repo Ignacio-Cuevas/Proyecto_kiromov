@@ -254,11 +254,19 @@ p {
 
 /* ========== Top Bar ========== */
 .top-bar {
-    background-color: var(--secondary-dark);
+    background: linear-gradient(90deg, var(--secondary-dark), #1e293b);
     color: white;
-    font-size: 0.8rem;
-    padding: 0.6rem 0;
+    font-size: 0.85rem;
+    padding: 10px 0;
+    font-weight: 500;
     border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.top-info span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    letter-spacing: 0.01em;
 }
 
 /* ========== Header ========== */
@@ -267,19 +275,19 @@ p {
     position: sticky;
     top: 0;
     z-index: 1000;
-    background: rgba(255, 255, 255, 0.75);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
-    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
     display: flex;
     align-items: center;
     transition: var(--transition);
 }
 
 .header.scrolled {
-    background: rgba(255, 255, 255, 0.9);
-    box-shadow: var(--shadow);
-    height: 70px;
+    background: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.1);
+    height: 75px;
 }
 
 .header.hidden {
@@ -297,14 +305,16 @@ p {
     align-items: center;
 }
 
-.hero-logo-img {
-    height: auto;
-    width: 100%;
-    max-width: 450px;
-    margin: 0 auto;
-    mix-blend-mode: multiply;
-    filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.05));
+.header-logo {
+    height: 60px;
+    width: auto;
+    object-fit: contain;
     transition: var(--transition);
+    mix-blend-mode: multiply;
+}
+
+.header.scrolled .header-logo {
+    height: 50px;
 }
 
 @keyframes fadeInUp {
@@ -411,13 +421,22 @@ p {
 
 /* ========== Hero (Medical Style) ========== */
 .hero-medical {
-    background: linear-gradient(to bottom, #f0fdf4 0%, #ffffff 100%);
-    /* Subtle clean gradient */
-    padding-top: 3rem;
-    padding-bottom: 6rem;
-    /* Space for floating cards */
+    background: radial-gradient(circle at top right, #f0fdf4 0%, #ffffff 70%);
+    padding-top: 5rem;
+    padding-bottom: 8rem;
     position: relative;
     overflow: visible;
+}
+
+.hero-medical::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 100%;
+    background: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%2309B1BA' fill-opacity='0.03' fill-rule='evenodd'%3E%3Ccircle cx='3' cy='3' r='3'/%3E%3C/g%3E%3C/svg%3E");
+    pointer-events: none;
 }
 
 .hero-grid {
@@ -641,6 +660,12 @@ p {
     .nav-link:hover::after,
     .nav-link.is-active::after {
         width: 100%;
+        background-color: var(--primary);
+    }
+    
+    .nav-link.is-active {
+        color: var(--primary);
+        font-weight: 600;
     }
 
     .desktop-only {
